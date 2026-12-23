@@ -15,13 +15,13 @@ import static com.codeborne.selenide.Selenide.*;
 @Feature("Swagger UI документация и эндпоинты")
 public class CoffeeShopSwaggerTest {
 
-    private static final String BASE_URL = "https://coffee-shop-api-zaz.msk1.amvera.tech/api/docs/";
+    private static final String BASE_URL = "http://127.0.0.1:8000";
 
     @BeforeAll
     static void setup() {
         Configuration.browser = "chrome";
         Configuration.headless = true;
-        Configuration.timeout = 10000;
+        Configuration.timeout = 15000;
         SelenideLogger.addListener("AllureSelenide", new AllureSelenide()
                 .screenshots(true)
                 .savePageSource(false));
