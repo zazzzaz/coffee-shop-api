@@ -27,21 +27,12 @@ jobs:
         working-directory: ./e2e-tests
         run: mvn test
 
-      - name: Get Allure history
-        uses: actions/checkout@v4
+      - name: Install Allure CLI and generate report
         if: always()
-        continue-on-error: true
-        with:
-          ref: gh-pages
-          path: gh-pages
-
-      - name: Generate Allure Report
-        uses: simple-elf/allure-report-action@v1.7
-        if: always()
-        with:
-          allure_results: e2e-tests/target/allure-results
-          allure_history: allure-history
-          keep_reports: 10
+        run: |
+          wget -q https://github.com
+          tar -zxf allure-2.30.0.tgz
+          ./allure-2.30.0/bin/allure generate e2e-tests/target/allure-results -o allure-report --clean
 
       - name: Deploy Allure Report to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
@@ -49,4 +40,4 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: gh-pages
-          publish_dir: allure-history
+          publish_dir: allure-report
