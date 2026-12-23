@@ -53,8 +53,9 @@ public class CoffeeShopSwaggerTest {
         $("#operations-categories-categories_list .opblock-summary-control").shouldBe(visible).click();
         $("#operations-categories-categories_list .try-out__btn").shouldBe(visible).click();
         $("#operations-categories-categories_list .execute").shouldBe(visible).click();
-        $("#operations-categories-categories_list .responses-table .response-col_status")
+        $("#operations-categories-categories_list .live-responses-table .response-col_status")
                 .shouldBe(visible)
                 .shouldHave(text("200"));
     }
+
 }
