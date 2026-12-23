@@ -1,4 +1,5 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"Тест проверяет доступность панели администрирования Django и наличие полей логина","163","Проверка страницы входа в Django Admin","","2026-12-23","passed","2026-12-23","","E2E: Проверка UI интерфейса кофейни","ru.coffeeshop.DjangoAppTest","testDjangoAdminLoginPage"
-"","4905","Проверка валидации: ошибка при неверном пароле в Admin","","2026-12-23","passed","2026-12-23","","E2E: Проверка UI интерфейса кофейни","ru.coffeeshop.DjangoAppTest","testAdminNegativeLogin"
-"","1184","Проверка работы Swagger UI и выполнения GET /api/categories/","","2026-12-23","passed","2026-12-23","","E2E: Проверка UI интерфейса кофейни","ru.coffeeshop.DjangoAppTest","testSwaggerUiCategoriesEndpoint"
+"","1266","Проверка работы Swagger UI и выполнения GET /api/categories/","","2026-12-23","passed","2026-12-23","","E2E: Проверка UI интерфейса кофейни","ru.coffeeshop.DjangoAppTest","testSwaggerUiCategoriesEndpoint"
+"Тест проверяет доступность панели администрирования Django и наличие полей логина","115","Проверка страницы входа в Django Admin","","2026-12-23","passed","2026-12-23","","E2E: Проверка UI интерфейса кофейни","ru.coffeeshop.DjangoAppTest","testDjangoAdminLoginPage"
+"","11028","Проверка валидации: ошибка при неверном пароле в Admin","","2026-12-23","passed","2026-12-23","","E2E: Проверка UI интерфейса кофейни","ru.coffeeshop.DjangoAppTest","testAdminNegativeLogin"
+"","15334","Проверка падения теста (для проверки генерации скриншота в Allure)","","2026-12-23","failed","2026-12-23","","E2E: Проверка UI интерфейса кофейни","ru.coffeeshop.DjangoAppTest","testIntentionalFailureForScreenshot"
