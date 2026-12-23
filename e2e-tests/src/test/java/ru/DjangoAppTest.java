@@ -42,6 +42,15 @@ public class DjangoAppTest extends BaseTest {
         executeGetCategories();
     }
 
+    @Test
+    @DisplayName("Проверка падения теста (для проверки генерации скриншота в Allure)")
+    @Severity(SeverityLevel.MINOR)
+    @Owner("QA Automation")
+    void testIntentionalFailureForScreenshot() {
+        openAdminPage();
+        checkNonExistentElement();
+    }
+
     @Step("Открываем страницу Django Admin")
     void openAdminPage() {
         open("/admin/login/");
@@ -80,5 +89,10 @@ public class DjangoAppTest extends BaseTest {
         $("#operations-categories-categories_list .live-responses-table td.response-col_status:not(.col_header)")
                 .shouldBe(visible)
                 .shouldHave(text("200"));
+    }
+
+    @Step("Ищем несуществующий элемент (тест должен упасть со скриншотом)")
+    void checkNonExistentElement() {
+        $("#non-existent-espresso-button").shouldBe(visible);
     }
 }
