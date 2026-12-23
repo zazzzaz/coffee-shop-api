@@ -1,0 +1,13 @@
+meta:
+  environment: python
+  toolchain:
+    name: pip
+    version: "3.10"
+
+build:
+  requirementsPath: requirements.txt
+
+run:
+  scriptName: ""
+  command: python manage.py migrate && python manage.py collectstatic --noinput && gunicorn config.wsgi:application --bind 0.0.0.0:80
+  containerPort: "80"
