@@ -27,12 +27,12 @@ jobs:
         working-directory: ./e2e-tests
         run: mvn test
 
-      - name: Install Allure CLI and generate report
+      - name: Generate Allure Report
         if: always()
         run: |
-          wget -q https://github.com
-          tar -zxf allure-2.30.0.tgz
-          ./allure-2.30.0/bin/allure generate e2e-tests/target/allure-results -o allure-report --clean
+          npm install -g allure-commandline
+          mkdir -p e2e-tests/target/allure-results
+          allure generate e2e-tests/target/allure-results -o allure-report --clean
 
       - name: Deploy Allure Report to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
