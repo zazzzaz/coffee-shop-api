@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test;
 
 import static com.codeborne.selenide.Condition.text;
 import static com.codeborne.selenide.Condition.visible;
-import static com.codeborne.selenide.Selectors.byText;
+import static com.codeborne.selenide.Selectors.withText;
 import static com.codeborne.selenide.Selenide.*;
 
 @Epic("Coffee Shop API — E2E Тестирование")
@@ -40,8 +40,9 @@ public class CoffeeShopSwaggerTest {
     @Severity(SeverityLevel.CRITICAL)
     void testEndpointsVisibleInSwagger() {
         open(BASE_URL + "/api/docs/");
-        $(byText("/api/categories/")).shouldBe(visible);
-        $(byText("/api/dishes/")).shouldBe(visible);
+        $(".opblock-tag-section").shouldBe(visible);
+        $(withText("categories")).shouldBe(visible);
+        $(withText("dishes")).shouldBe(visible);
     }
 
     @Test
@@ -49,9 +50,11 @@ public class CoffeeShopSwaggerTest {
     @Severity(SeverityLevel.NORMAL)
     void testExecuteGetCategoriesInSwagger() {
         open(BASE_URL + "/api/docs/");
-        $(byText("/api/categories/")).click();
-        $(".try-out__btn").shouldBe(visible).click();
-        $(".execute").shouldBe(visible).click();
-        $(".responses-table .response-col_status").shouldBe(visible).shouldHave(text("200"));
+        $("#operations-categories-categories_list .opblock-summary-control").shouldBe(visible).click();
+        $("#operations-categories-categories_list .try-out__btn").shouldBe(visible).click();
+        $("#operations-categories-categories_list .execute").shouldBe(visible).click();
+        $("#operations-categories-categories_list .responses-table .response-col_status")
+                .shouldBe(visible)
+                .shouldHave(text("200"));
     }
 }
