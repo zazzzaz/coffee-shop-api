@@ -1,4 +1,4 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","303","Проверка наличия разделов категорий и блюд в документации","","2026-12-23","passed","2026-12-23","","CoffeeShopSwaggerTest","CoffeeShopSwaggerTest","testEndpointsVisibleInSwagger"
-"","26720","Выполнение GET /api/categories/ через интерфейс Swagger UI","","2026-12-23","failed","2026-12-23","","CoffeeShopSwaggerTest","CoffeeShopSwaggerTest","testExecuteGetCategoriesInSwagger"
-"","399","Проверка загрузки главной страницы Swagger UI и заголовка API","","2026-12-23","passed","2026-12-23","","CoffeeShopSwaggerTest","CoffeeShopSwaggerTest","testSwaggerPageLoads"
+"","454","Проверка загрузки главной страницы Swagger UI и заголовка API","","2026-12-23","passed","2026-12-23","","CoffeeShopSwaggerTest","CoffeeShopSwaggerTest","testSwaggerPageLoads"
+"","14449","Выполнение GET /api/categories/ через интерфейс Swagger UI","","2026-12-23","passed","2026-12-23","","CoffeeShopSwaggerTest","CoffeeShopSwaggerTest","testExecuteGetCategoriesInSwagger"
+"","349","Проверка наличия разделов категорий и блюд в документации","","2026-12-23","passed","2026-12-23","","CoffeeShopSwaggerTest","CoffeeShopSwaggerTest","testEndpointsVisibleInSwagger"
